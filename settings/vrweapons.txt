@@ -1,0 +1,57 @@
+# VR: where each weapon's grip is held (Delta Force port, player.cpp).
+# <weapon name> <ahead> <left> <up>: the grip's place in the game's own
+# view, from the eye, in metres; that point goes to the controller.
+# A bigger <ahead> moves the weapon back toward you, a bigger <left>
+# to the right, a bigger <up> down. Read again while playing.
+# scope <engage> <release> <degrees>: a scoped weapon's scope comes on
+# when its hand is within <engage> metres of the head and goes off past
+# <release>; its view is <degrees> across.
+# scope 0.25 0.30 70
+default 0.150 -0.090 -0.360
+WPN_KNIFE 0.516 -0.177 -0.237
+# WPN_colt45 0.150 -0.090 -0.360
+WPN_M9Beretta 0.262 -0.008 -0.201
+# WPN_RemmingtonSG 0.150 -0.090 -0.360
+# WPN_CAR15AUTO 0.150 -0.090 -0.360
+# WPN_CAR15 0.150 -0.090 -0.360
+# WPN_CAR15M203AUTO 0.150 -0.090 -0.360
+# WPN_CAR15M203 0.150 -0.090 -0.360
+# WPN_CAR15M203HE 0.150 -0.090 -0.360
+# WPN_M16BURST 0.150 -0.090 -0.360
+# WPN_M16 0.150 -0.090 -0.360
+WPN_M16M203BURST 0.190 -0.034 -0.248
+WPN_M16M203 0.190 -0.034 -0.248
+WPN_M16M203HE 0.190 -0.034 -0.248
+WPN_M21 0.173 -0.058 -0.215
+# WPN_M24 0.150 -0.090 -0.360
+# WPN_W300 0.150 -0.090 -0.360
+# WPN_Barret 0.150 -0.090 -0.360
+# WPN_M249SAW 0.150 -0.090 -0.360
+# WPN_M60 0.150 -0.090 -0.360
+# WPN_MAG58 0.150 -0.090 -0.360
+# WPN_MP5 0.150 -0.090 -0.360
+WPN_GRENADEFB 0.330 -0.119 -0.160
+WPN_GRENADEHE 0.334 -0.109 -0.176
+WPN_GRENADESM 0.346 -0.119 -0.159
+# WPN_MEDPACK 0.150 -0.090 -0.360
+WPN_SATCHEL_CHARGE 0.515 -0.092 -0.288
+WPN_SATCHEL_DETONATOR 0.536 -0.178 -0.304
+# WPN_CLAYMORE 0.150 -0.090 -0.360
+WPN_AT4 0.142 -0.121 -0.202
+# WPN_EMPLCD50 0.150 -0.090 -0.360
+# WPN_EMP50ETEK 0.150 -0.090 -0.360
+# WPN_EMP50TRI 0.150 -0.090 -0.360
+# WPN_UG50cal 0.150 -0.090 -0.360
+# WPN_EMPLCD50NA 0.150 -0.090 -0.360
+# WPN_EMP50TRI180 0.150 -0.090 -0.360
+#
+# mount <weapon name> <ahead> <left> <up>: on that mounted gun, the view
+# moved by so much (metres along the gun's base: ahead, to the left, up).
+# mount default 0 0 0
+# mount WPN_EMPLCD50 0 0 0
+# mount WPN_EMPLCDMINI 0 0 0
+# mount WPN_EMPLCDGRND 0 0 0
+# mount WPN_EMPLMORTOR 0 0 0
+# mount WPN_EMcannon 0 0 0
+# mount WPN_EMPLCD50NA 0 0 0
+# mount WPN_WEAKAIMINI 0 0 0
